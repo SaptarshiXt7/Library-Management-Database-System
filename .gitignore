@@ -1,0 +1,14 @@
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
