@@ -1,0 +1,14 @@
+SQLITE 3 VALIDATION RESULTS
+===========================
+- Full setup script executed successfully.
+- Additional query examples were inspected and their corresponding SELECT operations executed.
+- Four book records, three member records, and three sample loan records were created.
+- Active loans view returned 2 records.
+- Overdue loans view returned 1 record on 12 December 2026, based on the included sample dates.
+- Test issue operation reduced available copies by one.
+- Test return operation restored available copies by one.
+- Deleting an active loan restored the available copy.
+- Attempting to issue a book with no remaining copies was rejected by the trigger.
+- Invalid member reference was rejected by foreign-key validation.
+- JOIN, LEFT JOIN with aggregation, and NOT EXISTS checks passed.
+- Result: all 7 validation groups passed.
